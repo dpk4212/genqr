@@ -1,0 +1,5 @@
+{
+  "name": "GenQR",
+  "description": "A modern QR code generator for creating customized QR codes for various data types.",
+  "requestFramePermissions": []
+}
